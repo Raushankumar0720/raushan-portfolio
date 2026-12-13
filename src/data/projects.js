@@ -1,4 +1,41 @@
 export const projects = [
+  // ========== FEATURED FULL STACK ==========
+  {
+    id: 15,
+    title: 'TicketForge',
+    category: 'fullstack',
+    description: 'Production-ready event ticketing & offline QR check-in platform. Prevents overselling with Postgres FOR UPDATE row locks, 10-minute hold expirations, idempotent Razorpay webhooks, Redis/BullMQ queues, and an IndexedDB offline gate scanner with HMAC-signed passes.',
+    techStack: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'Prisma', 'Redis', 'BullMQ', 'Razorpay'],
+    status: 'live',
+    thumbnail: null,
+    links: {
+      live: 'https://ticketforge-07.vercel.app',
+      github: 'https://github.com/Raushankumar0720/ticketforge',
+      youtube: null,
+    },
+  },
+  {
+    id: 12,
+    title: 'BYND',
+    category: 'fullstack',
+    description: 'No-code bidirectional sync engine that eliminates manual data entry. BYND connects Excel, CRM & invoices in real-time with AI-powered field mapping, conflict resolution, and automatic global tax compliance — saving global SMBs 16+ hours/week.',
+    techStack: ['React', 'Redux Toolkit', 'Node.js', 'Express', 'MongoDB', 'Mongoose', 'Axios', 'Vite', 'REST API'],
+    status: 'live',
+    thumbnail: '/projects/bynd/bynd_1.png',
+    thumbnails: [
+      '/projects/bynd/bynd_1.png',
+      '/projects/bynd/bynd_2.png',
+      '/projects/bynd/bynd_3.png',
+      '/projects/bynd/bynd_4.png',
+    ],
+    links: {
+      live: 'https://bynd-omega.vercel.app',
+      github: 'https://github.com/Raushankumar0720/bynd.git',
+      youtube: 'https://youtu.be/xutn4mjh1ys',
+      postman: 'https://documenter.getpostman.com/view/50841514/2sBXqMGyrZ',
+    },
+  },
+
   // ========== UI CLONES (6) ==========
   {
     id: 1,
@@ -169,28 +206,7 @@ export const projects = [
     },
   },
 
-  // ========== FULL STACK / MERN (2) ==========
-  {
-    id: 12,
-    title: 'BYND',
-    category: 'fullstack',
-    description: 'No-code bidirectional sync engine that eliminates manual data entry. BYND connects Excel, CRM & invoices in real-time with AI-powered field mapping, conflict resolution, and automatic global tax compliance — saving global SMBs 16+ hours/week.',
-    techStack: ['React', 'Redux Toolkit', 'Node.js', 'Express', 'MongoDB', 'Mongoose', 'Axios', 'Vite', 'REST API'],
-    status: 'live',
-    thumbnail: '/projects/bynd/bynd_1.png',
-    thumbnails: [
-      '/projects/bynd/bynd_1.png',
-      '/projects/bynd/bynd_2.png',
-      '/projects/bynd/bynd_3.png',
-      '/projects/bynd/bynd_4.png',
-    ],
-    links: {
-      live: 'https://bynd-omega.vercel.app',
-      github: 'https://github.com/Raushankumar0720/bynd.git',
-      youtube: 'https://youtu.be/xutn4mjh1ys',
-      postman: 'https://documenter.getpostman.com/view/50841514/2sBXqMGyrZ',
-    },
-  },
+  // ========== FULL STACK / MERN ==========
   {
     id: 13,
     title: 'ChatSphere',

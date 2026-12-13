@@ -16,6 +16,7 @@ export const techCategories = [
       { name: 'HTML5', icon: FaHtml5, color: '#e34f26', level: 95 },
       { name: 'CSS3', icon: FaCss3Alt, color: '#1572b6', level: 92 },
       { name: 'JavaScript (ES6+)', icon: FaJsSquare, color: '#f7df1e', level: 90 },
+      { name: 'TypeScript', icon: SiTypescript, color: '#3178c6', level: 85 },
       { name: 'React.js', icon: FaReact, color: '#61dafb', level: 88 },
       { name: 'Next.js', icon: SiNextdotjs, color: '#ffffff', level: 75 },
       { name: 'Redux / Zustand', icon: SiRedux, color: '#764abc', level: 80 },
@@ -42,8 +43,8 @@ export const techCategories = [
     description: 'Managing data with efficiency',
     skills: [
       { name: 'MongoDB', icon: SiMongodb, color: '#47a248', level: 85 },
-      { name: 'PostgreSQL', icon: SiPostgresql, color: '#4169e1', level: 70 },
-      { name: 'Redis', icon: SiRedis, color: '#dc382d', level: 65 },
+      { name: 'PostgreSQL', icon: SiPostgresql, color: '#4169e1', level: 82 },
+      { name: 'Redis', icon: SiRedis, color: '#dc382d', level: 80 },
     ],
   },
   {

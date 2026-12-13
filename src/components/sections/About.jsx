@@ -7,7 +7,7 @@ import Timeline from '../ui/Timeline';
 import './About.css';
 
 const stats = [
-  { label: 'Projects Built', value: '13+', icon: <FaCode /> },
+  { label: 'Projects Built', value: '14+', icon: <FaCode /> },
   { label: 'Technologies', value: '25+', icon: <FaRocket /> },
   { label: 'Certifications', value: '8', icon: <FaGraduationCap /> },
 ];
@@ -48,19 +48,19 @@ export default function About() {
             transition={{ duration: 0.6 }}
           >
             <p className="about-intro">
-              I am <strong>Raushan Kumar</strong>, a dedicated <strong>Full Stack Developer</strong> and <strong>React Specialist</strong> based in <strong>Ahmedabad, India</strong>. I specialize in building scalable, high-performance web applications using React, Node.js, MongoDB, and modern JavaScript.
+              I am <strong>Raushan Kumar</strong>, a dedicated <strong>Full Stack Developer</strong> based in <strong>Ahmedabad, India</strong>. I specialize in building scalable, production-ready web applications using TypeScript, React, Node.js, PostgreSQL, Redis, and MongoDB.
             </p>
             <p>
-              I thrive at the intersection of design and engineering. As a full stack engineer, whether crafting responsive frontend interfaces or architecting RESTful APIs and database schemas, I approach every project with clean code standards and obsessive attention to detail.
+              I thrive at the intersection of design and backend reliability — from crafting responsive frontend interfaces to architecting concurrency-safe APIs, webhook pipelines, and offline-first workflows with clean code standards.
             </p>
             <p>
-              Actively seeking full-time Full Stack Developer roles, engineering internships, and technical collaborations — available locally in Ahmedabad or for remote teams worldwide.
+              Actively seeking Full Stack or Backend Developer roles and engineering internships — <strong>Remote-first globally</strong>, and open to <strong>Onsite / Hybrid</strong> opportunities in Ahmedabad &amp; major tech hubs.
             </p>
 
             <div className="about-learning">
-              <span className="about-learning-label mono">Currently learning</span>
+              <span className="about-learning-label mono">Currently exploring</span>
               <div className="about-learning-tags">
-                <span className="about-tag">TypeScript</span>
+                <span className="about-tag">System Design</span>
                 <span className="about-tag">Docker</span>
                 <span className="about-tag">AWS</span>
               </div>
