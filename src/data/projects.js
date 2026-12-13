@@ -8,6 +8,11 @@ export const projects = [
     techStack: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'Prisma', 'Redis', 'BullMQ', 'Razorpay'],
     status: 'live',
     thumbnail: null,
+    challenges: [
+      'Prevented concurrent ticket overselling using PostgreSQL SELECT ... FOR UPDATE row locks inside atomic Prisma transactions.',
+      'Built idempotent Razorpay webhook & payment verification with amount validation, late-payment conflict flagging, and 10-minute BullMQ hold expiry.',
+      'Engineered an offline-first IndexedDB gate scanner with HMAC-SHA256 signed QR tokens, batched sync, and duplicate/conflict resolution.',
+    ],
     links: {
       live: 'https://ticketforge-07.vercel.app',
       github: 'https://github.com/Raushankumar0720/ticketforge',
@@ -28,11 +33,52 @@ export const projects = [
       '/projects/bynd/bynd_3.png',
       '/projects/bynd/bynd_4.png',
     ],
+    challenges: [
+      'Designed bidirectional sync pipelines across spreadsheets, CRM records, and invoice schemas with deterministic conflict resolution.',
+      'Built AI-assisted field mapping and automated tax compliance rules to eliminate repetitive manual data entry.',
+      'Structured modular REST APIs with Redux Toolkit state management for responsive real-time sync previews.',
+    ],
     links: {
       live: 'https://bynd-omega.vercel.app',
       github: 'https://github.com/Raushankumar0720/bynd.git',
       youtube: 'https://youtu.be/xutn4mjh1ys',
       postman: 'https://documenter.getpostman.com/view/50841514/2sBXqMGyrZ',
+    },
+  },
+  {
+    id: 16,
+    title: 'Digital Twin Autopilot',
+    category: 'fullstack',
+    description: '2nd Place at CodingGita HackSprint (30-hr hackathon). AI-powered cross-platform autopilot that learns user tone across Telegram & WhatsApp, recalls context via RAG, and provides a live web dashboard with an instant Kill Switch.',
+    techStack: ['React', 'Node.js', 'Python', 'Telegram API', 'WhatsApp API'],
+    status: 'live',
+    thumbnail: '/hackathons/hacksprint/hacksprint_2.png',
+    challenges: [
+      'Built unified webhook listeners for Telegram and WhatsApp with per-contact tone adaptation and RAG conversation memory.',
+      'Implemented a real-time web control panel with an instant global Kill Switch for privacy and manual override.',
+    ],
+    links: {
+      live: null,
+      github: 'https://github.com/Raushankumar0720/digital-twin-autopilot.git',
+      youtube: null,
+    },
+  },
+  {
+    id: 17,
+    title: 'MediTrack',
+    category: 'fullstack',
+    description: '2nd Place (Best Innovation) at HackIndia Ahmedabad (36-hr hackathon). AI-powered hospital medical inventory system that forecasts stock shortages from historical usage and automates reorder alerts.',
+    techStack: ['React', 'Node.js', 'MongoDB', 'TensorFlow.js', 'Chart.js'],
+    status: 'live',
+    thumbnail: null,
+    challenges: [
+      'Trained client/server shortage forecasting with TensorFlow.js over historical hospital consumption data.',
+      'Built interactive inventory analytics and automated low-stock reorder alerts in 36 hours.',
+    ],
+    links: {
+      live: null,
+      github: 'https://github.com/Raushankumar0720/MediTrack',
+      youtube: null,
     },
   },
 
@@ -94,7 +140,7 @@ export const projects = [
     thumbnail: '/kiwi_kisan_ui_clone_1_1776010000001_1776010610766.png',
     thumbnailHover: '/kiwi_kisan_ui_clone_2_1776010000003_1776010651140.png',
     links: {
-      live: 'https://youtu.be/OcSvDbHuSr0',
+      live: null,
       github: 'https://github.com/Raushankumar0720/Kiwi-Kisan',
       youtube: 'https://youtu.be/0aGW0kzUqh0',
     },
@@ -130,122 +176,12 @@ export const projects = [
     },
   },
 
-  // ========== FRONTEND (3) ==========
-  {
-    id: 7,
-    title: 'TaskFlow',
-    category: 'frontend',
-    description: 'Smart task manager with drag-and-drop reordering, priority levels, categories, subtask trees, and persistent local storage. Built for real productivity.',
-    techStack: ['React', 'Zustand', 'Tailwind CSS', 'DnD Kit'],
-    status: 'live',
-    thumbnail: null,
-    links: {
-      live: 'https://taskflow-app-demo.netlify.app',
-      github: 'https://github.com/Raushankumar0720/TaskFlow',
-      youtube: 'https://youtube.com/watch?v=demo1',
-    },
-  },
-  {
-    id: 8,
-    title: 'TypeSprint',
-    category: 'frontend',
-    description: 'Competitive typing speed test with live WPM & accuracy tracking, multiple difficulty modes, custom text upload, and performance history charts.',
-    techStack: ['React', 'Recharts', 'Framer Motion', 'CSS Modules'],
-    status: 'live',
-    thumbnail: null,
-    links: {
-      live: 'https://typesprint-demo.netlify.app',
-      github: 'https://github.com/Raushankumar0720/TypeSprint',
-      youtube: 'https://youtube.com/watch?v=demo2',
-    },
-  },
-  {
-    id: 9,
-    title: 'WeatherPulse',
-    category: 'frontend',
-    description: 'Beautiful weather dashboard with 5-day forecasts, interactive maps, city search, and data visualization. Powered by OpenWeather API.',
-    techStack: ['Next.js', 'Chart.js', 'OpenWeather API', 'Tailwind CSS'],
-    status: 'in-progress',
-    thumbnail: null,
-    links: {
-      live: null,
-      github: 'https://github.com/Raushankumar0720/WeatherPulse',
-      youtube: null,
-    },
-  },
-
-  // ========== BACKEND (2) ==========
-  {
-    id: 10,
-    title: 'AuthGuard API',
-    category: 'backend',
-    description: 'Production-ready authentication API with JWT tokens, refresh token rotation, role-based access control, rate limiting, and email verification.',
-    techStack: ['Node.js', 'Express', 'JWT', 'MongoDB', 'Nodemailer'],
-    status: 'live',
-    thumbnail: null,
-    links: {
-      live: 'https://authguard-api.onrender.com/api/docs',
-      github: 'https://github.com/Raushankumar0720/AuthGuard-API',
-      youtube: null,
-      postman: 'https://documenter.getpostman.com/view/example_auth',
-    },
-  },
-  {
-    id: 11,
-    title: 'BlogEngine API',
-    category: 'backend',
-    description: 'Full-featured blog REST API with CRUD operations, tag/category filtering, search, pagination, image upload, and Redis caching layer.',
-    techStack: ['Node.js', 'Express', 'PostgreSQL', 'Redis', 'Multer'],
-    status: 'in-progress',
-    thumbnail: null,
-    links: {
-      live: null,
-      github: 'https://github.com/Raushankumar0720/BlogEngine-API',
-      youtube: null,
-      postman: 'https://documenter.getpostman.com/view/example_blog',
-    },
-  },
-
-  // ========== FULL STACK / MERN ==========
-  {
-    id: 13,
-    title: 'ChatSphere',
-    category: 'fullstack',
-    description: 'Real-time chat application with public rooms, private DMs, file sharing, typing indicators, read receipts, online presence, and push notifications.',
-    techStack: ['React', 'Node.js', 'Socket.io', 'MongoDB', 'Redis'],
-    status: 'planned',
-    thumbnail: null,
-    links: {
-      live: null,
-      github: 'https://github.com/Raushankumar0720/ChatSphere',
-      youtube: null,
-      postman: 'https://documenter.getpostman.com/view/example_chat',
-    },
-  },
-  // ========== GAMES (1) ==========
-  {
-    id: 14,
-    title: 'Space Invaders Retro',
-    category: 'games',
-    description: 'A classic arcade-style Space Invaders game built with React and Canvas API. Features wave-based difficulty, score tracking, and retro sound effects.',
-    techStack: ['React', 'HTML5 Canvas', 'Hooks'],
-    status: 'live',
-    thumbnail: null,
-    links: {
-      live: 'https://raushan-space-invaders.netlify.app',
-      github: 'https://github.com/Raushankumar0720/Space-Invaders-React',
-      youtube: 'https://youtu.be/example_game',
-    },
-  },
 ];
 
 export const projectCategories = [
   { id: 'all', label: 'All Projects' },
-  { id: 'ui-clone', label: 'UI Clones' },
-  { id: 'games', label: 'Games' },
-  { id: 'frontend', label: 'Frontend' },
-  { id: 'backend', label: 'Backend' },
   { id: 'fullstack', label: 'Full Stack' },
+  { id: 'ui-clone', label: 'UI Clones' },
 ];
 
 export const statusConfig = {

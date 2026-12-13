@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react';
 import { HelmetProvider, Helmet } from 'react-helmet-async';
 import { ThemeProvider } from './context/ThemeContext';
 import ScrollProgress from './components/ui/ScrollProgress';
@@ -5,13 +6,14 @@ import Navbar from './components/layout/Navbar';
 import Hero from './components/sections/Hero';
 import About from './components/sections/About';
 import TechStack from './components/sections/TechStack';
-import Projects from './components/sections/Projects';
-import FigmaDesigns from './components/sections/FigmaDesigns';
-import Certificates from './components/sections/Certificates';
-import Hackathons from './components/sections/Hackathons';
-import Achievements from './components/sections/Achievements';
-import Contact from './components/sections/Contact';
 import Footer from './components/layout/Footer';
+
+const Projects = lazy(() => import('./components/sections/Projects'));
+const FigmaDesigns = lazy(() => import('./components/sections/FigmaDesigns'));
+const Certificates = lazy(() => import('./components/sections/Certificates'));
+const Hackathons = lazy(() => import('./components/sections/Hackathons'));
+const Achievements = lazy(() => import('./components/sections/Achievements'));
+const Contact = lazy(() => import('./components/sections/Contact'));
 
 import './styles/themes.css';
 import './styles/animations.css';
@@ -22,16 +24,16 @@ export default function App() {
     <HelmetProvider>
       <ThemeProvider>
         <Helmet>
-          <title>Raushan Kumar — Full Stack Developer | React, Node.js, MERN Stack Portfolio</title>
-          <meta name="description" content="Raushan Kumar is a Full Stack Developer from Ahmedabad, India specializing in React, Node.js, MongoDB, and the MERN stack. Explore live projects, hackathon wins, and professional experience." />
-          <meta name="keywords" content="Raushan Kumar, Full Stack Developer, React Developer, Node.js Developer, MERN Stack, Frontend Engineer, Ahmedabad Developer, India, Portfolio, Web Developer" />
+          <title>Raushan Kumar — Full Stack Developer | TypeScript, React, Node.js, PostgreSQL</title>
+          <meta name="description" content="Raushan Kumar is a Full Stack Developer from Ahmedabad, India specializing in TypeScript, React, Node.js, PostgreSQL, Redis, and MongoDB. Explore live production apps and hackathon wins." />
+          <meta name="keywords" content="Raushan Kumar, Full Stack Developer, TypeScript Developer, React Developer, Node.js Developer, PostgreSQL, Redis, MERN Stack, Frontend Engineer, Ahmedabad Developer, India, Portfolio" />
           <meta name="author" content="Raushan Kumar" />
           <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 
           {/* Open Graph */}
           <meta property="og:type" content="website" />
-          <meta property="og:title" content="Raushan Kumar — Full Stack Developer | React & MERN Stack Portfolio" />
-          <meta property="og:description" content="Full Stack Developer from Ahmedabad, India. Building performant, elegant web apps with React, Node.js, and MongoDB. View live projects and hackathon case studies." />
+          <meta property="og:title" content="Raushan Kumar — Full Stack Developer | TypeScript, React, Node.js & PostgreSQL" />
+          <meta property="og:description" content="Full Stack Developer from Ahmedabad, India. Building production-grade web apps with TypeScript, React, Node.js, PostgreSQL, Redis, and MongoDB." />
           <meta property="og:url" content="https://raushankumar-dev.vercel.app" />
           <meta property="og:image" content="https://raushankumar-dev.vercel.app/og-image.png" />
           <meta property="og:image:width" content="1200" />
@@ -41,8 +43,8 @@ export default function App() {
 
           {/* Twitter Card */}
           <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content="Raushan Kumar — Full Stack Developer | React & MERN Stack Portfolio" />
-          <meta name="twitter:description" content="Full Stack Developer from Ahmedabad, India. Building performant, elegant web apps with React, Node.js, and MongoDB." />
+          <meta name="twitter:title" content="Raushan Kumar — Full Stack Developer | TypeScript, React, Node.js & PostgreSQL" />
+          <meta name="twitter:description" content="Full Stack Developer from Ahmedabad, India. Building production-grade web apps with TypeScript, React, Node.js, PostgreSQL, Redis, and MongoDB." />
           <meta name="twitter:image" content="https://raushankumar-dev.vercel.app/og-image.png" />
           <meta name="twitter:creator" content="@RaushanKum68222" />
 
@@ -57,12 +59,14 @@ export default function App() {
           <Hero />
           <About />
           <TechStack />
-          <Projects />
-          <FigmaDesigns />
-          <Certificates />
-          <Hackathons />
-          <Achievements />
-          <Contact />
+          <Suspense fallback={null}>
+            <Projects />
+            <FigmaDesigns />
+            <Certificates />
+            <Hackathons />
+            <Achievements />
+            <Contact />
+          </Suspense>
         </main>
 
         <Footer />

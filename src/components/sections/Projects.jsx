@@ -182,36 +182,42 @@ export default function Projects() {
 
                       {/* Quick Links */}
                       <div className="project-links">
-                        <a 
-                          href={project.links.live || '#'} 
-                          onClick={(e) => handleLinkClick(e, project.status, project.links.live)}
-                          target={project.links.live && project.status === 'live' ? "_blank" : undefined} 
-                          rel="noopener noreferrer" 
-                          className="project-link project-link-primary"
-                          title="Live Demo"
-                        >
-                          <FaArrowUpRightFromSquare />
-                        </a>
-                        <a 
-                          href={project.links.github || '#'} 
-                          onClick={(e) => handleLinkClick(e, project.status, project.links.github)}
-                          target={project.links.github ? "_blank" : undefined} 
-                          rel="noopener noreferrer" 
-                          className="project-link"
-                          title="Source Code"
-                        >
-                          <FaGithub />
-                        </a>
-                        <a 
-                          href={project.links.youtube || '#'} 
-                          onClick={(e) => handleLinkClick(e, project.status, project.links.youtube)}
-                          target={project.links.youtube ? "_blank" : undefined} 
-                          rel="noopener noreferrer" 
-                          className="project-link project-link-youtube"
-                          title="Video Demo"
-                        >
-                          <FaYoutube />
-                        </a>
+                        {project.links.live && (
+                          <a 
+                            href={project.links.live} 
+                            onClick={(e) => handleLinkClick(e, project.status, project.links.live)}
+                            target={project.status === 'live' ? "_blank" : undefined} 
+                            rel="noopener noreferrer" 
+                            className="project-link project-link-primary"
+                            title="Live Demo"
+                          >
+                            <FaArrowUpRightFromSquare />
+                          </a>
+                        )}
+                        {project.links.github && (
+                          <a 
+                            href={project.links.github} 
+                            onClick={(e) => handleLinkClick(e, project.status, project.links.github)}
+                            target="_blank" 
+                            rel="noopener noreferrer" 
+                            className="project-link"
+                            title="Source Code"
+                          >
+                            <FaGithub />
+                          </a>
+                        )}
+                        {project.links.youtube && (
+                          <a 
+                            href={project.links.youtube} 
+                            onClick={(e) => handleLinkClick(e, project.status, project.links.youtube)}
+                            target="_blank" 
+                            rel="noopener noreferrer" 
+                            className="project-link project-link-youtube"
+                            title="Video Demo"
+                          >
+                            <FaYoutube />
+                          </a>
+                        )}
                       </div>
                     </div>
                   </div>
@@ -276,11 +282,18 @@ export default function Projects() {
                     </section>
 
                     <section className="project-modal-section">
-                      <h4 className="mono section-label">CHALLENGES & SOLUTIONS</h4>
+                      <h4 className="mono section-label">CHALLENGES &amp; SOLUTIONS</h4>
                       <ul className="project-modal-list">
-                        <li>Optimized rendering cycles for high-performance UI state management.</li>
-                        <li>Ensured full accessibility compliance and responsive fluid layout.</li>
-                        <li>Implemented robust error handling for external API interactions.</li>
+                        {(selectedProject.challenges && selectedProject.challenges.length > 0
+                          ? selectedProject.challenges
+                          : [
+                              'Recreated pixel-accurate layout, spacing, and typography across desktop and mobile breakpoints.',
+                              'Structured clean, reusable CSS/UI components with smooth hover and transition states.',
+                              'Verified cross-browser rendering and responsive fluid layout.',
+                            ]
+                        ).map((item, idx) => (
+                          <li key={idx}>{item}</li>
+                        ))}
                       </ul>
                     </section>
                   </div>
@@ -298,26 +311,33 @@ export default function Projects() {
                     <div className="project-modal-panel">
                       <h4 className="mono section-label"><FaLayerGroup /> ACTIONS</h4>
                       <div className="project-modal-actions">
-                        <a 
-                          href={selectedProject.links.live || '#'} 
-                          onClick={(e) => handleLinkClick(e, selectedProject.status, selectedProject.links.live)}
-                          target={selectedProject.links.live && selectedProject.status === 'live' ? "_blank" : undefined}
-                          className="project-modal-btn primary"
-                        >
-                          <FaArrowUpRightFromSquare /> View Live Site
-                        </a>
-                        <a 
-                          href={selectedProject.links.github || '#'} 
-                          onClick={(e) => handleLinkClick(e, selectedProject.status, selectedProject.links.github)}
-                          target={selectedProject.links.github && selectedProject.status === 'live' ? "_blank" : undefined}
-                          className="project-modal-btn outline"
-                        >
-                          <FaGithub /> Source Code
-                        </a>
+                        {selectedProject.links.live && (
+                          <a 
+                            href={selectedProject.links.live} 
+                            onClick={(e) => handleLinkClick(e, selectedProject.status, selectedProject.links.live)}
+                            target={selectedProject.status === 'live' ? "_blank" : undefined}
+                            rel="noopener noreferrer"
+                            className="project-modal-btn primary"
+                          >
+                            <FaArrowUpRightFromSquare /> View Live Site
+                          </a>
+                        )}
+                        {selectedProject.links.github && (
+                          <a 
+                            href={selectedProject.links.github} 
+                            onClick={(e) => handleLinkClick(e, selectedProject.status, selectedProject.links.github)}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="project-modal-btn outline"
+                          >
+                            <FaGithub /> Source Code
+                          </a>
+                        )}
                         {selectedProject.links.youtube && (
                           <a 
                             href={selectedProject.links.youtube} 
                             target="_blank" 
+                            rel="noopener noreferrer"
                             className="project-modal-btn youtube"
                           >
                             <FaYoutube /> Video Demo
