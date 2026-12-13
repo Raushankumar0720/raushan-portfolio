@@ -1,8 +1,8 @@
 export const NAV_SECTIONS = [
   { id: 'home', label: 'Home' },
   { id: 'about', label: 'About' },
-  { id: 'techstack', label: 'Tech Stack' },
   { id: 'projects', label: 'Projects' },
+  { id: 'techstack', label: 'Tech Stack' },
   { id: 'figma-designs', label: 'Figma Designs' },
   { id: 'certificates', label: 'Certificates' },
   { id: 'hackathons', label: 'Hackathons' },
@@ -13,8 +13,8 @@ export const NAV_SECTIONS = [
 export const SECTION_NUMBERS = {
   home: '00',
   about: '01',
-  techstack: '02',
-  projects: '03',
+  projects: '02',
+  techstack: '03',
   'figma-designs': '04',
   certificates: '05',
   hackathons: '06',

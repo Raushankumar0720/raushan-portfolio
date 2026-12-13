@@ -8,6 +8,12 @@ export const projects = [
     techStack: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'Prisma', 'Redis', 'BullMQ', 'Razorpay'],
     status: 'live',
     thumbnail: null,
+    architecture: [
+      'Checkout & 10m Hold',
+      'Postgres FOR UPDATE Lock',
+      'Idempotent Razorpay Webhook',
+      'BullMQ Email + Offline Gate',
+    ],
     challenges: [
       'Prevented concurrent ticket overselling using PostgreSQL SELECT ... FOR UPDATE row locks inside atomic Prisma transactions.',
       'Built idempotent Razorpay webhook & payment verification with amount validation, late-payment conflict flagging, and 10-minute BullMQ hold expiry.',
@@ -32,6 +38,12 @@ export const projects = [
       '/projects/bynd/bynd_2.png',
       '/projects/bynd/bynd_3.png',
       '/projects/bynd/bynd_4.png',
+    ],
+    architecture: [
+      'Excel / CRM / Invoices',
+      'AI Field Mapping',
+      'Conflict Resolution',
+      'Bidirectional Sync + Tax',
     ],
     challenges: [
       'Designed bidirectional sync pipelines across spreadsheets, CRM records, and invoice schemas with deterministic conflict resolution.',
@@ -71,6 +83,12 @@ export const projects = [
     techStack: ['React', 'Node.js', 'MongoDB', 'TensorFlow.js', 'Chart.js'],
     status: 'live',
     thumbnail: null,
+    architecture: [
+      'Checkout & 10m Hold',
+      'Postgres FOR UPDATE Lock',
+      'Idempotent Razorpay Webhook',
+      'BullMQ Email + Offline Gate',
+    ],
     challenges: [
       'Trained client/server shortage forecasting with TensorFlow.js over historical hospital consumption data.',
       'Built interactive inventory analytics and automated low-stock reorder alerts in 36 hours.',

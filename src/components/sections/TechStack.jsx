@@ -22,7 +22,7 @@ export default function TechStack() {
     <section id="techstack" className="section">
       <div className="container">
         <SectionHeader
-          number="02"
+          number="03"
           title="Tech Stack"
           subtitle="Technologies I use to bring ideas to life"
         />

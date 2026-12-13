@@ -73,7 +73,7 @@ export default function Projects() {
     <section id="projects" className="section projects-section">
       <div className="container">
         <SectionHeader
-          number="03"
+          number="02"
           title="Projects"
           subtitle="A curated showcase of what I've built, what I'm building, and what's next."
         />
@@ -280,6 +280,35 @@ export default function Projects() {
                       <h4 className="mono section-label">OVERVIEW</h4>
                       <p className="project-modal-description">{selectedProject.description}</p>
                     </section>
+
+                    {selectedProject.architecture && selectedProject.architecture.length > 0 && (
+                      <section className="project-modal-section">
+                        <h4 className="mono section-label">SYSTEM ARCHITECTURE</h4>
+                        <div
+                          style={{
+                            display: 'flex',
+                            flexWrap: 'wrap',
+                            alignItems: 'center',
+                            gap: '0.45rem',
+                            marginTop: '0.25rem',
+                          }}
+                        >
+                          {selectedProject.architecture.map((step, idx) => (
+                            <span
+                              key={idx}
+                              style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem' }}
+                            >
+                              <span className="tech-chip mono">{step}</span>
+                              {idx < selectedProject.architecture.length - 1 && (
+                                <span className="mono" style={{ color: 'var(--accent)', fontWeight: 700 }}>
+                                  →
+                                </span>
+                              )}
+                            </span>
+                          ))}
+                        </div>
+                      </section>
+                    )}
 
                     <section className="project-modal-section">
                       <h4 className="mono section-label">CHALLENGES &amp; SOLUTIONS</h4>

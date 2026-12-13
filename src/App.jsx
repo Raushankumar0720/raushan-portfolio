@@ -58,9 +58,9 @@ export default function App() {
         <main>
           <Hero />
           <About />
-          <TechStack />
           <Suspense fallback={null}>
             <Projects />
+            <TechStack />
             <FigmaDesigns />
             <Certificates />
             <Hackathons />
