@@ -14,7 +14,7 @@ export default function Certificates() {
     <section id="certificates" className="section">
       <div className="container">
         <SectionHeader
-          number="04"
+          number="05"
           title="Certificates"
           subtitle="Continuous learning, validated by industry-recognized certifications."
         />

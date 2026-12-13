@@ -1006,7 +1006,7 @@ export default function Hackathons() {
     <section id="hackathons" className="section hackathons-section">
       <div className="container">
         <SectionHeader
-          number="05"
+          number="06"
           title="Hackathons"
           subtitle="Building under pressure, collaborating with brilliant minds."
         />

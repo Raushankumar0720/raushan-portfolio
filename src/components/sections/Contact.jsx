@@ -1,6 +1,6 @@
 import { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FaPaperPlane, FaMapPin, FaEnvelope, FaCircleCheck } from 'react-icons/fa6';
+import { FaPaperPlane, FaMapPin, FaEnvelope, FaCircleCheck, FaCopy, FaCheck } from 'react-icons/fa6';
 import emailjs from '@emailjs/browser';
 import SectionHeader from '../layout/SectionHeader';
 import Button from '../ui/Button';
@@ -12,6 +12,8 @@ export default function Contact() {
   const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '' });
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
+  const [errorMsg, setErrorMsg] = useState('');
+  const [copied, setCopied] = useState(false);
 
   const form = useRef();
 
@@ -19,9 +21,16 @@ export default function Contact() {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
+  const handleCopyEmail = () => {
+    navigator.clipboard?.writeText(contactInfo.email);
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2000);
+  };
+
   const handleSubmit = async (e) => {
     e.preventDefault();
     setIsLoading(true);
+    setErrorMsg('');
 
     try {
       await emailjs.sendForm(
@@ -36,7 +45,7 @@ export default function Contact() {
       setTimeout(() => setIsSubmitted(false), 5000);
     } catch (error) {
       console.error('EmailJS Error:', error);
-      alert('Failed to send message. Please try again or contact me directly via email.');
+      setErrorMsg(`Could not send via form right now — email me directly at ${contactInfo.email}`);
     } finally {
       setIsLoading(false);
     }
@@ -46,7 +55,7 @@ export default function Contact() {
     <section id="contact" className="section contact-section">
       <div className="container">
         <SectionHeader
-          number="06"
+          number="08"
           title="Contact"
           subtitle="Let's build something remarkable together."
         />
@@ -72,11 +81,34 @@ export default function Contact() {
             <div className="contact-details">
               <div className="contact-detail-item">
                 <FaEnvelope className="contact-detail-icon" />
-                <div>
+                <div style={{ flex: 1 }}>
                   <span className="contact-detail-label">Email</span>
-                  <a href={`mailto:${contactInfo.email}`} className="contact-detail-value">
-                    {contactInfo.email}
-                  </a>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
+                    <a href={`mailto:${contactInfo.email}`} className="contact-detail-value">
+                      {contactInfo.email}
+                    </a>
+                    <button
+                      type="button"
+                      onClick={handleCopyEmail}
+                      className="mono"
+                      style={{
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        gap: '0.35rem',
+                        fontSize: '0.72rem',
+                        padding: '0.2rem 0.55rem',
+                        borderRadius: '6px',
+                        border: '1px solid var(--card-border)',
+                        background: 'var(--bg-tertiary)',
+                        color: 'var(--text-secondary)',
+                        cursor: 'pointer',
+                      }}
+                      title="Copy email address"
+                    >
+                      {copied ? <FaCheck /> : <FaCopy />}
+                      {copied ? 'Copied' : 'Copy'}
+                    </button>
+                  </div>
                 </div>
               </div>
               <div className="contact-detail-item">
@@ -180,6 +212,18 @@ export default function Contact() {
                 className="form-input form-textarea"
               />
             </div>
+
+            {errorMsg && (
+              <p
+                style={{
+                  color: 'var(--danger)',
+                  fontSize: '0.85rem',
+                  marginBottom: '0.75rem',
+                }}
+              >
+                {errorMsg}
+              </p>
+            )}
 
             <AnimatePresence mode="wait">
               {isSubmitted ? (

@@ -11,50 +11,11 @@ import { PERSONAL } from '../../utils/constants';
 import { useTheme } from '../../context/ThemeContext';
 import './Hero.css';
 
-const floatingBadges = [
-  { label: 'React', emoji: '⚛️', x: '0%', y: '78%', delay: 1.5 },
-  { label: 'Node.js', emoji: '🟢', x: '48%', y: '0%', delay: 0.8 },
-  { label: 'MongoDB', emoji: '🍃', x: '-20%', y: '25%', delay: 1.6 },
-  { label: 'TypeScript', emoji: '🔷', x: '87%', y: '40%', delay: 1.2 },
-  { label: 'JavaScript', emoji: '🟡', x: '90%', y: '85%', delay: 1.0 },
-];
-
 const roleTitles = [
-  'Full Stack Developer',
-  'MERN Stack Engineer',
-  'React Craftsman',
-  'Backend Architect',
-  'UI / UX Enthusiast',
-  'Problem Solver',
+  'Full Stack Engineer',
+  'TypeScript & React Developer',
+  'Backend & Payments Architect',
 ];
-
-function FloatingBadge({ label, emoji, x, y, delay }) {
-  const props = useSpring({
-    from: { y: 0 },
-    to: async (next) => {
-      while (true) {
-        await next({ y: -10 });
-        await next({ y: 10 });
-      }
-    },
-    config: { duration: 2500 + delay * 500 },
-    delay: delay * 400,
-  });
-
-  return (
-    <animated.div
-      className="hero-floating-badge glass"
-      style={{
-        left: x,
-        top: y,
-        transform: props.y.to((y) => `translate3d(0, ${y}px, 0)`),
-      }}
-    >
-      <span>{emoji}</span>
-      <span className="mono">{label}</span>
-    </animated.div>
-  );
-}
 
 const avatarVariants = {
   enter: {
@@ -141,7 +102,7 @@ export default function Hero() {
             transition={{ delay: 0.3 }}
           >
             <span className="hero-status-dot" />
-            <span className="mono">Available for work</span>
+            <span className="mono">Open to Remote &amp; Onsite Roles</span>
           </motion.div>
 
           <h1 className="hero-name">
@@ -177,9 +138,10 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.9 }}
           >
-            I craft <strong>performant, elegant web apps</strong> — from pixel-perfect
-            frontends to scalable backend systems. Based in Ahmedabad,
-            building for the world. 🌍
+            I build <strong>concurrency-safe backends</strong> and{' '}
+            <strong>fast React interfaces</strong> — from PostgreSQL row-locked
+            ticketing platforms to real-time sync engines. Based in Ahmedabad,
+            shipping for remote teams worldwide.
           </motion.p>
 
           <motion.div
@@ -252,12 +214,6 @@ export default function Hero() {
         >
           <div className="hero-avatar-wrapper">
             <div className="hero-orbit-ring hero-orbit-ring-spin" />
-            <div className="hero-orbit-ring hero-orbit-ring-2 hero-orbit-ring-spin-reverse" />
-            <div className="hero-orbit-ring hero-orbit-ring-3" />
-
-            <div className="hero-orbit-dot hero-orbit-dot-1" />
-            <div className="hero-orbit-dot hero-orbit-dot-2" />
-            <div className="hero-orbit-dot hero-orbit-dot-3" />
 
             <div className="hero-avatar">
               <AnimatePresence mode="wait">
@@ -299,10 +255,6 @@ export default function Hero() {
               </AnimatePresence>
             </div>
           </div>
-
-          {floatingBadges.map((badge) => (
-            <FloatingBadge key={badge.label} {...badge} />
-          ))}
         </motion.div>
       </div>
 

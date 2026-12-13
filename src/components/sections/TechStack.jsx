@@ -1,60 +1,18 @@
-import { useRef, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import gsap from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import SectionHeader from '../layout/SectionHeader';
 import Card from '../ui/Card';
 import { techCategories } from '../../data/techStack';
 import './TechStack.css';
 
-gsap.registerPlugin(ScrollTrigger);
-
-function SkillBar({ name, icon: Icon, color, level, index }) {
-  const barRef = useRef(null);
-
-  useEffect(() => {
-    if (barRef.current) {
-      gsap.fromTo(
-        barRef.current,
-        { scaleX: 0 },
-        {
-          scaleX: level / 100,
-          duration: 1.2,
-          ease: 'power3.out',
-          scrollTrigger: {
-            trigger: barRef.current,
-            start: 'top 85%',
-            toggleActions: 'play none none reset',
-          },
-          delay: index * 0.05,
-        }
-      );
-    }
-  }, [level, index]);
-
+function SkillChip({ name, icon: Icon, color }) {
   return (
     <motion.div
-      className="skill-item"
-      whileHover={{ x: 4 }}
-      transition={{ duration: 0.2 }}
+      className="skill-chip"
+      whileHover={{ y: -2 }}
+      transition={{ duration: 0.15 }}
     >
-      <div className="skill-header">
-        <div className="skill-name">
-          <Icon className="skill-icon" style={{ color }} />
-          <span>{name}</span>
-        </div>
-        <span className="skill-level mono">{level}%</span>
-      </div>
-      <div className="skill-bar-track">
-        <div
-          ref={barRef}
-          className="skill-bar-fill"
-          style={{
-            background: `linear-gradient(90deg, ${color}, ${color}88)`,
-            boxShadow: `0 0 10px ${color}40`,
-          }}
-        />
-      </div>
+      <Icon className="skill-icon" style={{ color }} />
+      <span>{name}</span>
     </motion.div>
   );
 }
@@ -81,8 +39,8 @@ export default function TechStack() {
               </div>
 
               <div className="techstack-skills">
-                {cat.skills.map((skill, i) => (
-                  <SkillBar key={skill.name} {...skill} index={i} />
+                {cat.skills.map((skill) => (
+                  <SkillChip key={skill.name} {...skill} />
                 ))}
               </div>
             </Card>
