@@ -60,7 +60,7 @@ export const projects = [
     links: {
       live: null,
       github: 'https://github.com/Raushankumar0720/digital-twin-autopilot.git',
-      youtube: null,
+      youtube: 'https://res.cloudinary.com/dztrqgnkx/video/upload/v1786873147/WhatsApp_Video_2026-07-10_at_8.49.19_PM_1_un3epl.mp4',
     },
   },
   {
