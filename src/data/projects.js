@@ -7,7 +7,13 @@ export const projects = [
     description: 'Production-ready event ticketing & offline QR check-in platform. Prevents overselling with Postgres FOR UPDATE row locks, 10-minute hold expirations, idempotent Razorpay webhooks, Redis/BullMQ queues, and an IndexedDB offline gate scanner with HMAC-signed passes.',
     techStack: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'Prisma', 'Redis', 'BullMQ', 'Razorpay'],
     status: 'live',
-    thumbnail: null,
+    thumbnail: '/projects/ticketforge/tf_1.png',
+    thumbnails: [
+      '/projects/ticketforge/tf_1.png',
+      '/projects/ticketforge/tf_2.png',
+      '/projects/ticketforge/tf_3.png',
+      '/projects/ticketforge/tf_4.png',
+    ],
     architecture: [
       'Checkout & 10m Hold',
       'Postgres FOR UPDATE Lock',
@@ -82,7 +88,13 @@ export const projects = [
     description: '2nd Place (Best Innovation) at HackIndia Ahmedabad (36-hr hackathon). AI-powered hospital medical inventory system that forecasts stock shortages from historical usage and automates reorder alerts.',
     techStack: ['React', 'Node.js', 'MongoDB', 'TensorFlow.js', 'Chart.js'],
     status: 'live',
-    thumbnail: null,
+    thumbnail: '/projects/ticketforge/tf_1.png',
+    thumbnails: [
+      '/projects/ticketforge/tf_1.png',
+      '/projects/ticketforge/tf_2.png',
+      '/projects/ticketforge/tf_3.png',
+      '/projects/ticketforge/tf_4.png',
+    ],
     architecture: [
       'Checkout & 10m Hold',
       'Postgres FOR UPDATE Lock',
