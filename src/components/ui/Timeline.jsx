@@ -1,28 +1,35 @@
 import { motion } from 'framer-motion';
-import { FaGraduationCap, FaBriefcase, FaCode, FaRocket } from 'react-icons/fa6';
+import { FaGraduationCap, FaTrophy, FaCode, FaRocket } from 'react-icons/fa6';
 import './Timeline.css';
 
 const timelineData = [
   {
-    year: '2025',
-    title: 'Self-Taught Mastery',
-    category: 'learning',
-    icon: <FaCode />,
-    desc: 'Mastered the MERN stack and advanced frontend architectures. Focusing on performance and production-ready deployments.',
-  },
-  {
-    year: '2024',
-    title: 'Full Stack Engineering',
-    category: 'learning',
+    year: '2026',
+    title: 'Production SaaS & Open Source',
+    category: 'engineering',
     icon: <FaRocket />,
-    desc: 'Dived deep into Node.js, Express, and MongoDB. Built multiple real-world applications and clones to sharpen architectural skills.',
+    desc: 'Shipped TicketForge (PostgreSQL FOR UPDATE locks, BullMQ, Razorpay webhooks, offline QR gate) and BYND. Merged OSS fixes in BerriAI/litellm (#42887) and gods-eye-view (#722).',
   },
   {
-    year: '2023',
-    title: 'Frontend Foundations',
-    category: 'learning',
+    year: '2026',
+    title: "2nd Place — CodingGita HackSprint '26",
+    category: 'hackathon',
+    icon: <FaTrophy />,
+    desc: 'Built Digital Twin Autopilot in 30 hours using React, FastAPI, Groq LPU, and RAG across Telegram and WhatsApp with an instant Kill Switch dashboard.',
+  },
+  {
+    year: '2025',
+    title: "Full-Stack & HackIndia '25 Runner-Up",
+    category: 'hackathon',
+    icon: <FaCode />,
+    desc: "Built end-to-end apps with TypeScript, React, Node.js, and MongoDB. Won 2nd Place (Best Innovation) at HackIndia '25 Ahmedabad with MediTrack.",
+  },
+  {
+    year: '2025',
+    title: 'B.E. in CSE — Swaminarayan University',
+    category: 'education',
     icon: <FaGraduationCap />,
-    desc: 'Started the journey with HTML, CSS, and JavaScript. Fell in love with the creative aspect of web development.',
+    desc: 'Started B.E. in Computer Science & Engineering (CGPA: 8.93/10 across Sem 1 & 2) alongside C++ Data Structures & Algorithms on LeetCode.',
   },
 ];
 
