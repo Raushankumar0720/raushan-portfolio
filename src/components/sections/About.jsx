@@ -7,9 +7,9 @@ import Timeline from '../ui/Timeline';
 import './About.css';
 
 const stats = [
-  { label: 'Projects Built', value: '14+', icon: <FaCode /> },
-  { label: 'Technologies', value: '25+', icon: <FaRocket /> },
-  { label: 'Certifications', value: '8', icon: <FaGraduationCap /> },
+  { label: 'Projects Built', value: '10+', icon: <FaCode /> },
+  { label: 'Technologies', value: '20+', icon: <FaRocket /> },
+  { label: 'Certifications', value: '3', icon: <FaGraduationCap /> },
 ];
 
 export default function About() {
