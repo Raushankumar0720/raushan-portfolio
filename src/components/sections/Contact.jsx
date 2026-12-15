@@ -55,7 +55,7 @@ export default function Contact() {
     <section id="contact" className="section contact-section">
       <div className="container">
         <SectionHeader
-          number="08"
+          number="07"
           title="Contact"
           subtitle="Open to engineering internships, remote roles, and collaborations."
         />

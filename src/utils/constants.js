@@ -12,11 +12,10 @@ export const SECTION_NUMBERS = {
   about: '01',
   projects: '02',
   techstack: '03',
-  'figma-designs': '04',
-  certificates: '05',
-  hackathons: '06',
-  achievements: '07',
-  contact: '08',
+  certificates: '04',
+  hackathons: '05',
+  achievements: '06',
+  contact: '07',
 };
 
 export const PERSONAL = {

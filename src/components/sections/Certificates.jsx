@@ -13,7 +13,7 @@ export default function Certificates() {
     <section id="certificates" className="section">
       <div className="container">
         <SectionHeader
-          number="05"
+          number="04"
           title="Certificates"
           subtitle="Verified credentials in C++ and React."
         />

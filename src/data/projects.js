@@ -107,7 +107,7 @@ export const projects = [
     ],
     links: {
       live: null,
-      github: 'https://github.com/Raushankumar0720/MediTrack',
+      github: null,
       youtube: null,
     },
   },
@@ -142,9 +142,8 @@ export const projects = [
     thumbnailHover: '/ethena_ui_clone_2_1776006686945.png',
     links: {
       live: 'https://ethenaclone-by-raushankumar.netlify.app/',
-      github: 'https://github.com/Raushankumar0720/Ethena-Clone',
+      github: null,
       youtube: 'https://youtu.be/DqeaifbGOuk',
-      figma: 'https://www.figma.com/community/file/ethena_clone',
     },
   },
   {
@@ -158,9 +157,8 @@ export const projects = [
     thumbnailHover: '/bevel_ui_clone_2_1776007267123_1776007288016.png',
     links: {
       live: 'https://shave-clone-by-raushankumar.netlify.app/',
-      github: 'https://github.com/Raushankumar0720/Bevel-Clone',
+      github: null,
       youtube: 'https://youtu.be/BD47qUWGgIY',
-      figma: 'https://www.figma.com/community/file/bevel_clone',
     },
   },
   {
@@ -174,7 +172,7 @@ export const projects = [
     thumbnailHover: '/livecoin_ui_clone_2_1776007325432_1776007345331.png',
     links: {
       live: 'https://livecoinwatch-clone-by-raushankumar.netlify.app/',
-      github: 'https://github.com/Raushankumar0720/LiveCoin-Clone',
+      github: null,
       youtube: 'https://youtu.be/OcSvDbHuSr0',
     },
   },
@@ -189,7 +187,7 @@ export const projects = [
     thumbnailHover: '/kiwi_kisan_ui_clone_2_1776010000003_1776010651140.png',
     links: {
       live: null,
-      github: 'https://github.com/Raushankumar0720/Kiwi-Kisan',
+      github: null,
       youtube: 'https://youtu.be/0aGW0kzUqh0',
     },
   },
@@ -204,7 +202,7 @@ export const projects = [
     thumbnailHover: '/keychron_ui_clone_2_1776010000006_1776010820077.png',
     links: {
       live: 'https://keychron-clone-by-raushankumar.netlify.app/',
-      github: 'https://github.com/Raushankumar0720/Keychron-Clone',
+      github: null,
       youtube: null,
     },
   },
@@ -219,7 +217,7 @@ export const projects = [
     thumbnailHover: '/kore_ai_ui_clone_2_1776010000008_1776010859488.png',
     links: {
       live: 'https://koreai-clone-by-raushankumar.netlify.app/',
-      github: 'https://github.com/Raushankumar0720/KoreAI-Clone',
+      github: null,
       youtube: null,
     },
   },

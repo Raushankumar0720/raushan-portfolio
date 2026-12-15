@@ -36,9 +36,6 @@ export const achievements = [
     description: 'Awarded 2nd Place in a 36-hour hackathon for MediTrack, an AI-powered hospital inventory shortage predictor and automated reorder alert system.',
     icon: FaMedal,
     category: 'hackathon',
-    links: [
-      { label: 'MediTrack Repo', url: 'https://github.com/Raushankumar0720/MediTrack' },
-    ],
   },
   {
     id: 4,

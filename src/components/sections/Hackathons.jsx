@@ -1006,36 +1006,38 @@ export default function Hackathons() {
     <section id="hackathons" className="section hackathons-section">
       <div className="container">
         <SectionHeader
-          number="06"
+          number="05"
           title="Hackathons"
           subtitle="Rapid 30–36 hour product builds and podium finishes."
         />
 
-        {/* Tab Toggle */}
-        <div className="hackathon-tabs">
-          <motion.button
-            className={`hackathon-tab ${activeTab === 'offline' ? 'active' : ''}`}
-            onClick={() => setActiveTab('offline')}
-            whileHover={{ y: -2 }}
-            whileTap={{ scale: 0.97 }}
-          >
-            🏢 Offline
-            {activeTab === 'offline' && (
-              <motion.div className="hackathon-tab-indicator" layoutId="hack-tab" transition={{ type: 'spring', stiffness: 380, damping: 30 }} />
-            )}
-          </motion.button>
-          <motion.button
-            className={`hackathon-tab ${activeTab === 'online' ? 'active' : ''}`}
-            onClick={() => setActiveTab('online')}
-            whileHover={{ y: -2 }}
-            whileTap={{ scale: 0.97 }}
-          >
-            🌐 Online
-            {activeTab === 'online' && (
-              <motion.div className="hackathon-tab-indicator" layoutId="hack-tab" transition={{ type: 'spring', stiffness: 380, damping: 30 }} />
-            )}
-          </motion.button>
-        </div>
+        {/* Tab Toggle (only shown when online hackathons exist) */}
+        {onlineHackathons.length > 0 && (
+          <div className="hackathon-tabs">
+            <motion.button
+              className={`hackathon-tab ${activeTab === 'offline' ? 'active' : ''}`}
+              onClick={() => setActiveTab('offline')}
+              whileHover={{ y: -2 }}
+              whileTap={{ scale: 0.97 }}
+            >
+              🏢 Offline
+              {activeTab === 'offline' && (
+                <motion.div className="hackathon-tab-indicator" layoutId="hack-tab" transition={{ type: 'spring', stiffness: 380, damping: 30 }} />
+              )}
+            </motion.button>
+            <motion.button
+              className={`hackathon-tab ${activeTab === 'online' ? 'active' : ''}`}
+              onClick={() => setActiveTab('online')}
+              whileHover={{ y: -2 }}
+              whileTap={{ scale: 0.97 }}
+            >
+              🌐 Online
+              {activeTab === 'online' && (
+                <motion.div className="hackathon-tab-indicator" layoutId="hack-tab" transition={{ type: 'spring', stiffness: 380, damping: 30 }} />
+              )}
+            </motion.button>
+          </div>
+        )}
 
         {/* Content */}
         <AnimatePresence mode="wait">

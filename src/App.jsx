@@ -9,7 +9,6 @@ import TechStack from './components/sections/TechStack';
 import Footer from './components/layout/Footer';
 
 const Projects = lazy(() => import('./components/sections/Projects'));
-const FigmaDesigns = lazy(() => import('./components/sections/FigmaDesigns'));
 const Certificates = lazy(() => import('./components/sections/Certificates'));
 const Hackathons = lazy(() => import('./components/sections/Hackathons'));
 const Achievements = lazy(() => import('./components/sections/Achievements'));
@@ -61,7 +60,6 @@ export default function App() {
           <Suspense fallback={null}>
             <Projects />
             <TechStack />
-            <FigmaDesigns />
             <Certificates />
             <Hackathons />
             <Achievements />
