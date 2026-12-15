@@ -15,7 +15,7 @@ const ThemeContext = createContext();
 export function ThemeProvider({ children }) {
   const [theme, setTheme] = useState(() => {
     const saved = localStorage.getItem('rk-portfolio-theme');
-    return saved && THEMES.includes(saved) ? saved : 'industrial';
+    return saved && THEMES.includes(saved) ? saved : 'dark';
   });
 
   useEffect(() => {

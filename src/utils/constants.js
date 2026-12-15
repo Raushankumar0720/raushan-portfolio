@@ -3,10 +3,7 @@ export const NAV_SECTIONS = [
   { id: 'about', label: 'About' },
   { id: 'projects', label: 'Projects' },
   { id: 'techstack', label: 'Tech Stack' },
-  { id: 'figma-designs', label: 'Figma Designs' },
-  { id: 'certificates', label: 'Certificates' },
   { id: 'hackathons', label: 'Hackathons' },
-  { id: 'achievements', label: 'Achievements' },
   { id: 'contact', label: 'Contact' },
 ];
 

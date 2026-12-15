@@ -1,11 +1,9 @@
 import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaArrowUpRightFromSquare, FaGithub, FaYoutube, FaXmark, FaLayerGroup, FaGear, FaCode } from 'react-icons/fa6';
-import Tilt from 'react-parallax-tilt';
 import SectionHeader from '../layout/SectionHeader';
 import { StatusBadge } from '../ui/Badge';
 import { projects, projectCategories, statusConfig } from '../../data/projects';
-import { useTheme } from '../../context/ThemeContext';
 import './Projects.css';
 
 // Animated thumbnail carousel for projects with multiple screenshots
@@ -49,7 +47,6 @@ function AnimatedThumbnail({ thumbnails, title }) {
 export default function Projects() {
   const [activeFilter, setActiveFilter] = useState('all');
   const [selectedProject, setSelectedProject] = useState(null);
-  const { theme } = useTheme();
 
   const handleLinkClick = (e, status, url) => {
     e.stopPropagation(); // Don't trigger modal click
@@ -111,18 +108,7 @@ export default function Projects() {
                 exit={{ opacity: 0, scale: 0.9, y: -20 }}
                 transition={{ duration: 0.4, delay: i * 0.05 }}
               >
-                <Tilt
-                  className="project-card-tilt"
-                  tiltMaxAngleX={10}
-                  tiltMaxAngleY={10}
-                  scale={1.02}
-                  transitionSpeed={1500}
-                  glareEnable={true}
-                  glareMaxOpacity={0.15}
-                  glareColor={theme === 'dark' || theme === 'cyber' ? '#ffffff' : 'var(--accent)'}
-                  glarePosition="all"
-                  glareBorderRadius="20px"
-                >
+                <div className="project-card-tilt">
                   <div 
                     className="project-card" 
                     onClick={() => setSelectedProject(project)}
@@ -221,7 +207,7 @@ export default function Projects() {
                       </div>
                     </div>
                   </div>
-                </Tilt>
+                </div>
               </motion.div>
             ))}
           </AnimatePresence>

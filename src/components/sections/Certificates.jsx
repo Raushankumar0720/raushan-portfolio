@@ -3,7 +3,6 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { FaAward, FaArrowUpRightFromSquare, FaXmark } from 'react-icons/fa6';
 import SectionHeader from '../layout/SectionHeader';
 import Card from '../ui/Card';
-import Tilt from 'react-parallax-tilt';
 import { certificates } from '../../data/certificates';
 import './Certificates.css';
 
@@ -22,18 +21,7 @@ export default function Certificates() {
         <div className="certificates-grid">
           {certificates.map((cert, i) => (
             <div key={cert.id} className="cert-card-wrapper">
-              <Tilt
-                tiltMaxAngleX={10}
-                tiltMaxAngleY={10}
-                scale={1.02}
-                transitionSpeed={1500}
-                glareEnable={true}
-                glareMaxOpacity={0.1}
-                glareColor="#ffffff"
-                glarePosition="all"
-                glareBorderRadius="24px"
-              >
-                <Card delay={i * 0.08} glow className="cert-card">
+              <Card delay={i * 0.08} className="cert-card">
                   {/* Certificate Visual */}
                   <div 
                     className="cert-visual" 
@@ -91,7 +79,6 @@ export default function Certificates() {
                     </div>
                   </div>
                 </Card>
-              </Tilt>
             </div>
           ))}
         </div>
