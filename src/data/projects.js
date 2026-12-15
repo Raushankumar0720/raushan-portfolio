@@ -111,6 +111,24 @@ export const projects = [
       youtube: null,
     },
   },
+  {
+    id: 18,
+    title: 'UI Intelligence Engine',
+    category: 'fullstack',
+    description: 'Analytical design ledger and AI component quality simulator that scores UI components on Performance, Accessibility (a11y), and SEO with export-ready code.',
+    techStack: ['React', 'JavaScript', 'Tailwind CSS', 'Vite'],
+    status: 'live',
+    thumbnail: null,
+    challenges: [
+      'Built real-time component auditing rules across Performance, Accessibility (a11y), and SEO benchmarks.',
+      'Designed an interactive playground with instant visual feedback and clean exportable component code.',
+    ],
+    links: {
+      live: 'https://ui-intelligence-engine-nu.vercel.app/',
+      github: 'https://github.com/Raushankumar0720/UI-Intelligence-Engine',
+      youtube: null,
+    },
+  },
 
   // ========== UI CLONES (6) ==========
   {

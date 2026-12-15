@@ -9,15 +9,24 @@ export const achievements = [
     description: 'Won 2nd Place and ₹3,000 cash prize for building Digital Twin Autopilot, an AI-powered cross-platform responder with Groq LPU, RAG memory, and a live Kill Switch.',
     icon: FaTrophy,
     category: 'hackathon',
+    links: [
+      { label: 'Demo Video', url: 'https://res.cloudinary.com/dztrqgnkx/video/upload/v1786873147/WhatsApp_Video_2026-07-10_at_8.49.19_PM_1_un3epl.mp4' },
+      { label: 'Repo', url: 'https://github.com/Raushankumar0720/digital-twin-autopilot' },
+    ],
   },
   {
     id: 2,
     title: 'Open Source Contributor (Merged PRs)',
     organization: 'BerriAI/litellm, accordproject/apap & gods-eye-view',
     date: '2026',
-    description: 'Merged production bug fixes in BerriAI/litellm (#42887: URL slash sanitization), accordproject/apap (#357: int32 ID & offset validation), and bilawalsidhu/gods-eye-view (#722: 502 & cache guard), with active PRs in RocketChat and AsyncAPI.',
+    description: 'Merged production bug fixes across major open-source codebases, with active PRs in RocketChat and AsyncAPI.',
     icon: FaStar,
     category: 'community',
+    links: [
+      { label: 'litellm #42887', url: 'https://github.com/BerriAI/litellm/pull/42887' },
+      { label: 'apap #357', url: 'https://github.com/accordproject/apap/pull/357' },
+      { label: 'gods-eye-view #722', url: 'https://github.com/bilawalsidhu/gods-eye-view/pull/722' },
+    ],
   },
   {
     id: 3,
@@ -27,6 +36,9 @@ export const achievements = [
     description: 'Awarded 2nd Place in a 36-hour hackathon for MediTrack, an AI-powered hospital inventory shortage predictor and automated reorder alert system.',
     icon: FaMedal,
     category: 'hackathon',
+    links: [
+      { label: 'MediTrack Repo', url: 'https://github.com/Raushankumar0720/MediTrack' },
+    ],
   },
   {
     id: 4,

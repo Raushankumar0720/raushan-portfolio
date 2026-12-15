@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { FaArrowUpRightFromSquare } from 'react-icons/fa6';
 import SectionHeader from '../layout/SectionHeader';
 import { achievements } from '../../data/achievements';
 import { SECTION_NUMBERS } from '../../utils/constants';
@@ -55,6 +56,33 @@ export default function Achievements() {
                 <h3 className="achievement-title">{item.title}</h3>
                 <p className="achievement-org">{item.organization}</p>
                 <p className="achievement-desc">{item.description}</p>
+                {item.links && item.links.length > 0 && (
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem', marginTop: '0.75rem' }}>
+                    {item.links.map((link) => (
+                      <a
+                        key={link.url}
+                        href={link.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mono"
+                        style={{
+                          display: 'inline-flex',
+                          alignItems: 'center',
+                          gap: '0.35rem',
+                          fontSize: '0.72rem',
+                          padding: '0.25rem 0.6rem',
+                          borderRadius: '6px',
+                          border: '1px solid var(--card-border)',
+                          background: 'var(--bg-tertiary)',
+                          color: 'var(--accent)',
+                          textDecoration: 'none',
+                        }}
+                      >
+                        {link.label} <FaArrowUpRightFromSquare style={{ fontSize: '0.62rem' }} />
+                      </a>
+                    ))}
+                  </div>
+                )}
               </div>
 
               <div className="achievement-card-bg" />
