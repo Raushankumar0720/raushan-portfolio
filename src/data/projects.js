@@ -25,6 +25,20 @@ export const projects = [
       'Built idempotent Razorpay webhook & payment verification with amount validation, late-payment conflict flagging, and 10-minute BullMQ hold expiry.',
       'Engineered an offline-first IndexedDB gate scanner with HMAC-SHA256 signed QR tokens, batched sync, and duplicate/conflict resolution.',
     ],
+    decisions: [
+      {
+        title: 'Pessimistic Row Locks (FOR UPDATE) vs. Optimistic Retries',
+        detail: 'Chose PostgreSQL row-level locks inside atomic Prisma transactions so concurrent last-ticket checkouts serialize cleanly without retry errors during drops.',
+      },
+      {
+        title: 'Fixed 1,500+ N+1 Queries on Offline Gate Sync',
+        detail: 'Replaced per-scan DB queries in /api/gate/sync with a single upfront findMany + Map lookup, reducing 500-scan syncs from ~1,500 roundtrips to 1 batch.',
+      },
+      {
+        title: 'Network-First Service Worker + Redis Cost Tuning',
+        detail: 'Switched HTML navigations in sw.js to network-first to prevent stale JS hash white-screens, and tuned BullMQ drainDelay/stalledInterval with a 2m DB sweep.',
+      },
+    ],
     links: {
       live: 'https://ticketforge-07.vercel.app',
       github: 'https://github.com/Raushankumar0720/ticketforge',
@@ -55,6 +69,16 @@ export const projects = [
       'Designed bidirectional sync pipelines across spreadsheets, CRM records, and invoice schemas with deterministic conflict resolution.',
       'Built AI-assisted field mapping and automated tax compliance rules to eliminate repetitive manual data entry.',
       'Structured modular REST APIs with Redux Toolkit state management for responsive real-time sync previews.',
+    ],
+    decisions: [
+      {
+        title: 'Deterministic Conflict Resolution vs. Silent Overwrites',
+        detail: 'Tracked field-level sync conflicts explicitly across Excel, CRM, and invoices instead of last-write-wins so financial records stay auditable.',
+      },
+      {
+        title: 'Schema-Validated AI Field Mapping',
+        detail: 'Paired AI-suggested column mappings with strict schema validation rules to keep bidirectional syncs predictable across diverse SMB formats.',
+      },
     ],
     links: {
       live: 'https://bynd-omega.vercel.app',

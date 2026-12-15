@@ -311,6 +311,45 @@ export default function Projects() {
                         ))}
                       </ul>
                     </section>
+
+                    {selectedProject.decisions && selectedProject.decisions.length > 0 && (
+                      <section className="project-modal-section">
+                        <h4 className="mono section-label">ENGINEERING DECISIONS &amp; TRADE-OFFS</h4>
+                        <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
+                          {selectedProject.decisions.map((d, idx) => (
+                            <div
+                              key={idx}
+                              style={{
+                                padding: '0.75rem 0.9rem',
+                                borderRadius: '10px',
+                                background: 'var(--bg-tertiary)',
+                                border: '1px solid var(--card-border)',
+                              }}
+                            >
+                              <div
+                                style={{
+                                  fontSize: '0.85rem',
+                                  fontWeight: 600,
+                                  color: 'var(--text-primary)',
+                                  marginBottom: '0.2rem',
+                                }}
+                              >
+                                {d.title}
+                              </div>
+                              <div
+                                style={{
+                                  fontSize: '0.8rem',
+                                  color: 'var(--text-secondary)',
+                                  lineHeight: 1.55,
+                                }}
+                              >
+                                {d.detail}
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      </section>
+                    )}
                   </div>
 
                   <aside className="project-modal-sidebar">
