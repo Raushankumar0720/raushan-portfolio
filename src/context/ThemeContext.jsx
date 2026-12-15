@@ -6,7 +6,7 @@ const THEME_META = {
   industrial: { name: 'Industrial', emoji: '🏗️', color: '#E6B325' },
   nordic: { name: 'Nordic', emoji: '❄️', color: '#2D3748' },
   organic: { name: 'Organic', emoji: '🍀', color: '#00FF9D' },
-  dark: { name: 'Dark', emoji: '🌙', color: '#818cf8' },
+  dark: { name: 'Dark', emoji: '🌙', color: '#60a5fa' },
   cupertino: { name: 'Cupertino', emoji: '🍎', color: '#0066CC' },
 };
 

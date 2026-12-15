@@ -1008,7 +1008,7 @@ export default function Hackathons() {
         <SectionHeader
           number="06"
           title="Hackathons"
-          subtitle="Building under pressure, collaborating with brilliant minds."
+          subtitle="Rapid 30–36 hour product builds and podium finishes."
         />
 
         {/* Tab Toggle */}

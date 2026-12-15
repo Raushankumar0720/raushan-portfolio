@@ -24,7 +24,7 @@ export default function TechStack() {
         <SectionHeader
           number="03"
           title="Tech Stack"
-          subtitle="Technologies I use to bring ideas to life"
+          subtitle="Core languages, frameworks, and infrastructure I ship with."
         />
 
         <div className="techstack-grid">

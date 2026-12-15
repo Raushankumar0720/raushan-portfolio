@@ -15,7 +15,7 @@ export default function Certificates() {
         <SectionHeader
           number="05"
           title="Certificates"
-          subtitle="Continuous learning, validated by industry-recognized certifications."
+          subtitle="Verified credentials in C++ and React."
         />
 
         <div className="certificates-grid">

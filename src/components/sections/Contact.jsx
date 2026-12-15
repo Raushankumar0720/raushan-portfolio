@@ -57,7 +57,7 @@ export default function Contact() {
         <SectionHeader
           number="08"
           title="Contact"
-          subtitle="Let's build something remarkable together."
+          subtitle="Open to engineering internships, remote roles, and collaborations."
         />
 
         <div className="contact-content">
@@ -70,12 +70,10 @@ export default function Contact() {
             transition={{ duration: 0.6 }}
           >
             <h2 className="contact-headline">
-              Let's build something{' '}
-              <span className="gradient-text">remarkable together.</span>
+              Get in <span className="gradient-text">touch.</span>
             </h2>
             <p className="contact-desc">
-              I'm actively looking for opportunities. Whether it's a job, a freelance project,
-              or just a technical conversation — my inbox is always open.
+              Looking for a Full Stack or Backend Intern, or want to talk through TicketForge or an open-source PR? Reach out directly by email or use the form.
             </p>
 
             <div className="contact-details">

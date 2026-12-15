@@ -35,7 +35,7 @@ export default function About() {
         <SectionHeader
           number="01"
           title="About"
-          subtitle="Turning complex ideas into clean code — one commit at a time."
+          subtitle="Background, engineering focus, and current direction."
         />
 
         <div className="about-content">
@@ -48,13 +48,13 @@ export default function About() {
             transition={{ duration: 0.6 }}
           >
             <p className="about-intro">
-              I am <strong>Raushan Kumar</strong>, a dedicated <strong>Full Stack Developer</strong> based in <strong>Ahmedabad, India</strong>. I specialize in building scalable, production-ready web applications using TypeScript, React, Node.js, PostgreSQL, Redis, and MongoDB.
+              I'm <strong>Raushan Kumar</strong>, a Computer Science undergraduate and <strong>Full Stack Engineer</strong> in <strong>Ahmedabad, India</strong>, building web applications with TypeScript, React, Node.js, PostgreSQL, and Redis.
             </p>
             <p>
-              I thrive at the intersection of design and backend reliability — from crafting responsive frontend interfaces to architecting concurrency-safe APIs, webhook pipelines, and offline-first workflows with clean code standards.
+              My focus is backend reliability and crisp frontend execution — from row-locked ticketing transactions and idempotent payment webhooks to offline-first browser storage and clean UI state.
             </p>
             <p>
-              Actively seeking Full Stack or Backend Developer roles and engineering internships — <strong>Remote-first globally</strong>, and open to <strong>Onsite / Hybrid</strong> opportunities in Ahmedabad &amp; major tech hubs.
+              I'm open to <strong>Software Engineering Internships</strong> and <strong>early-career Full Stack / Backend roles</strong> — Remote-first globally, and open to Onsite or Hybrid teams in India.
             </p>
 
             <div className="about-learning">

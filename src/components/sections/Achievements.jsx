@@ -31,7 +31,7 @@ export default function Achievements() {
         <SectionHeader
           number={SECTION_NUMBERS.achievements}
           title="Achievements"
-          subtitle="Milestones, awards, and recognitions earned throughout my journey."
+          subtitle="Verified hackathon wins, merged OSS PRs, and academic results."
         />
 
         <motion.div

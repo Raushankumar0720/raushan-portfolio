@@ -72,7 +72,7 @@ export default function Projects() {
         <SectionHeader
           number="02"
           title="Projects"
-          subtitle="A curated showcase of what I've built, what I'm building, and what's next."
+          subtitle="Selected full-stack systems, hackathon builds, and UI studies."
         />
 
         {/* Filter Tabs */}

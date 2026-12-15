@@ -60,20 +60,20 @@ code, .mono {
 /* ---------- Container ---------- */
 .container {
   width: 100%;
-  max-width: 1200px;
+  max-width: 1120px;
   margin: 0 auto;
   padding: 0 1.5rem;
 }
 
 .container-lg {
-  max-width: 1400px;
+  max-width: 1320px;
   margin: 0 auto;
   padding: 0 2rem;
 }
 
 /* ---------- Section ---------- */
 .section {
-  padding: 6rem 0;
+  padding: 5rem 0;
   position: relative;
 }
 
