@@ -13,7 +13,7 @@
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid var(--card-border);
-  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03), 0 0 10px var(--accent-glow);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
 }
 
 .navbar-shrunk {
@@ -43,11 +43,11 @@
 .navbar-links {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  padding: 0.4rem;
-  background: rgba(255, 255, 255, 0.03);
+  gap: 0.35rem;
+  padding: 0.35rem;
+  background: var(--bg-secondary);
   border-radius: 100px;
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--card-border);
 }
 
 .navbar-link {

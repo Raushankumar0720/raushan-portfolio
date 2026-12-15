@@ -4,7 +4,7 @@ import { HiMenuAlt3, HiX } from 'react-icons/hi';
 import ThemeDropdown from '../ui/ThemeDropdown';
 import Logo from '../ui/Logo';
 import { useScrollSpy } from '../../hooks/useScrollSpy';
-import { NAV_SECTIONS } from '../../utils/constants';
+import { NAV_SECTIONS, SECTION_NUMBERS } from '../../utils/constants';
 import './Navbar.css';
 
 export default function Navbar() {
@@ -55,7 +55,7 @@ export default function Navbar() {
         animate={{ y: 0 }}
         transition={{ duration: 0.6, ease: [0.25, 0.46, 0.45, 0.94] }}
       >
-        <div className="navbar-inner container-lg">
+        <div className="navbar-inner container">
           {/* Logo */}
           <a href="#home" className="navbar-logo" onClick={(e) => { e.preventDefault(); handleNavClick('home'); }}>
             <Logo size={isShrunk ? 36 : 42} />
@@ -122,7 +122,7 @@ export default function Navbar() {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: i * 0.08 + 0.2 }}
                   >
-                    <span className="mobile-menu-idx mono">0{i + 1}</span>
+                    <span className="mobile-menu-idx mono">{SECTION_NUMBERS[section.id]}</span>
                     <span className="mobile-menu-title">{section.label}</span>
                   </motion.button>
                 ))}
