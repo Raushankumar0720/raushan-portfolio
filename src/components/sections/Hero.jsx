@@ -49,10 +49,9 @@ export default function Hero() {
           </p>
 
           <p className="hero-bio">
-            I build <strong>concurrency-safe backends</strong> and{' '}
-            <strong>fast React interfaces</strong> — from PostgreSQL row-locked
-            ticketing systems (<strong>TicketForge</strong>) to real-time sync
-            engines (<strong>BYND</strong>).
+            I design <strong>concurrency-safe APIs</strong>, resilient queue &amp;
+            payment pipelines, and <strong>fast React interfaces</strong> — shipping
+            production web apps and contributing fixes to open-source developer tools.
           </p>
 
           <div className="hero-cta">
