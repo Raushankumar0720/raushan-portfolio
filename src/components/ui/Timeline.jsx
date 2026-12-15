@@ -8,7 +8,7 @@ const timelineData = [
     title: 'Production SaaS & Open Source',
     category: 'engineering',
     icon: <FaRocket />,
-    desc: 'Shipped TicketForge (PostgreSQL FOR UPDATE locks, BullMQ, Razorpay webhooks, offline QR gate) and BYND. Merged OSS fixes in BerriAI/litellm (#42887) and gods-eye-view (#722).',
+    desc: 'Shipped TicketForge (PostgreSQL FOR UPDATE locks, BullMQ, Razorpay webhooks, offline QR gate) and BYND. Merged OSS fixes in BerriAI/litellm (#42887), accordproject/apap (#357), and gods-eye-view (#722).',
   },
   {
     year: '2026',

@@ -13,9 +13,9 @@ export const achievements = [
   {
     id: 2,
     title: 'Open Source Contributor (Merged PRs)',
-    organization: 'BerriAI/litellm & gods-eye-view',
+    organization: 'BerriAI/litellm, accordproject/apap & gods-eye-view',
     date: '2026',
-    description: 'Merged production bug fixes in BerriAI/litellm (#42887: URL slash sanitization) and bilawalsidhu/gods-eye-view (#722: 502 & cache guard on oversized live track responses), with active PRs in RocketChat and AsyncAPI.',
+    description: 'Merged production bug fixes in BerriAI/litellm (#42887: URL slash sanitization), accordproject/apap (#357: int32 ID & offset validation), and bilawalsidhu/gods-eye-view (#722: 502 & cache guard), with active PRs in RocketChat and AsyncAPI.',
     icon: FaStar,
     category: 'community',
   },
