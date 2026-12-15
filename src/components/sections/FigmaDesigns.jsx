@@ -13,7 +13,7 @@ export default function FigmaDesigns() {
         <SectionHeader
           number={SECTION_NUMBERS['figma-designs']}
           title="Figma Designs"
-          subtitle="UI/UX design systems and high-fidelity prototypes crafted with precision."
+          subtitle="UI layouts, design systems, and interactive prototypes in Figma."
         />
 
         <div className="figma-grid">

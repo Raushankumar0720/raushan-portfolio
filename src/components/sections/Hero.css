@@ -49,39 +49,22 @@
 .hero-status {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  padding: 0.4rem 1rem;
-  border: 1px solid var(--accent);
-  border-radius: 30px;
-  font-size: 0.78rem;
-  color: var(--accent);
+  gap: 0.55rem;
+  padding: 0.38rem 0.9rem;
+  border: 1px solid var(--card-border);
+  border-radius: 999px;
+  font-size: 0.76rem;
+  color: var(--text-secondary);
   width: fit-content;
-  background: var(--badge-bg);
+  background: var(--bg-secondary);
 }
 
 .hero-status-dot {
-  width: 8px;
-  height: 8px;
+  width: 7px;
+  height: 7px;
   border-radius: 50%;
-  background: var(--accent);
-  position: relative;
-}
-
-.hero-status-dot::after {
-  content: '';
-  position: absolute;
-  inset: -4px;
-  border-radius: 50%;
-  background: var(--accent);
-  opacity: 0.4;
-  filter: blur(2px);
-  animation: pulseGlowScale 2s ease-in-out infinite;
-  will-change: transform, opacity;
-}
-
-@keyframes pulseGlowScale {
-  0%, 100% { transform: scale(1); opacity: 0.4; }
-  50% { transform: scale(1.6); opacity: 0.1; }
+  background: var(--success);
+  flex-shrink: 0;
 }
 
 /* Name */
@@ -152,51 +135,11 @@
   text-decoration: none;
 }
 
-/* Brand specific hover colors */
 .hero-social-btn:hover {
   transform: translateY(-2px);
-}
-
-.hero-social-btn.gh:hover {
-  border-color: #333;
-  color: var(--text-primary);
-  background: rgba(100, 100, 100, 0.1);
-  box-shadow: 0 4px 14px rgba(100, 100, 100, 0.2);
-}
-
-.hero-social-btn.li:hover {
-  border-color: #0077b5;
-  color: #0077b5;
-  background: rgba(0, 119, 181, 0.1);
-  box-shadow: 0 4px 14px rgba(0, 119, 181, 0.3);
-}
-
-.hero-social-btn.x:hover {
-  border-color: var(--text-primary);
-  color: var(--text-primary);
-  background: rgba(100, 100, 100, 0.1);
-  box-shadow: 0 4px 14px rgba(100, 100, 100, 0.2);
-}
-
-.hero-social-btn.yt:hover {
-  border-color: #ff0000;
-  color: #ff0000;
-  background: rgba(255, 0, 0, 0.1);
-  box-shadow: 0 4px 14px rgba(255, 0, 0, 0.3);
-}
-
-.hero-social-btn.lc:hover {
-  border-color: #ffa116;
-  color: #ffa116;
-  background: rgba(255, 161, 22, 0.1);
-  box-shadow: 0 4px 14px rgba(255, 161, 22, 0.3);
-}
-
-.hero-social-btn.sl:hover {
-  border-color: #15c39a;
-  color: #15c39a;
-  background: rgba(21, 195, 154, 0.1);
-  box-shadow: 0 4px 14px rgba(21, 195, 154, 0.3);
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--badge-bg);
 }
 
 /* Right / Editorial Portrait Card */

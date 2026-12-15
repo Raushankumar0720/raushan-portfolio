@@ -2,7 +2,6 @@ import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { FaArrowUp } from 'react-icons/fa6';
 import Logo from '../ui/Logo';
-import Magnetic from '../ui/Magnetic';
 import { socialLinks } from '../../data/socialLinks';
 import './Footer.css';
 
@@ -54,7 +53,7 @@ export default function Footer() {
               </div>
             </div>
             <p className="footer-tagline">
-              Full Stack Developer · Ahmedabad, India <br/>
+              Full Stack Engineer · Ahmedabad, India <br/>
               <span className="mono footer-time">
                 {liveTime}
               </span>
@@ -63,24 +62,22 @@ export default function Footer() {
 
           <div className="footer-socials">
             {socialLinks.map((link) => (
-              <Magnetic key={link.name} strength={0.4}>
-                <motion.a
-                  href={link.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={`footer-social-link ${link.label.toLowerCase()}`}
-                  aria-label={link.name}
-                  whileHover={{ y: -3 }}
-                >
-                  <link.icon />
-                </motion.a>
-              </Magnetic>
+              <a
+                key={link.name}
+                href={link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="footer-social-link"
+                aria-label={link.name}
+              >
+                <link.icon />
+              </a>
             ))}
           </div>
 
           <div className="footer-right">
             <p className="footer-copy">
-              © {new Date().getFullYear()} Raushan Kumar (RK) [All rights reserved] 
+              © {new Date().getFullYear()} Raushan Kumar. All rights reserved.
             </p>
           </div>
         </div>

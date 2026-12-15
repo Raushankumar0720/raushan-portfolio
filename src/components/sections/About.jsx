@@ -88,7 +88,7 @@ export default function About() {
                 <div className="about-status-dot" />
                 <div>
                   <h4 className="gradient-text">Open to Work</h4>
-                  <p className="about-card-sub">Full-Time · Internship · Freelance · Remote</p>
+                  <p className="about-card-sub">Internships · Remote · Early-Career Full-Stack</p>
                 </div>
               </div>
             </Card>

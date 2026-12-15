@@ -5,7 +5,6 @@ import AnimatedText from '../ui/AnimatedText';
 import Button from '../ui/Button';
 import ResumeModal from '../ui/ResumeModal';
 import { socialLinks } from '../../data/socialLinks';
-import Magnetic from '../ui/Magnetic';
 import { PERSONAL } from '../../utils/constants';
 import './Hero.css';
 
@@ -89,19 +88,16 @@ export default function Hero() {
 
           <div className="hero-socials">
             {socialLinks.map((link) => (
-              <Magnetic key={link.name} strength={0.25}>
-                <motion.a
-                  href={link.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={`hero-social-btn ${link.label.toLowerCase()}`}
-                  title={link.name}
-                  whileHover={{ y: -2 }}
-                  whileTap={{ scale: 0.95 }}
-                >
-                  <link.icon />
-                </motion.a>
-              </Magnetic>
+              <a
+                key={link.name}
+                href={link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hero-social-btn"
+                title={link.name}
+              >
+                <link.icon />
+              </a>
             ))}
           </div>
         </motion.div>
