@@ -1,18 +1,18 @@
-export const projects = [
+﻿export const projects = [
   // ========== FEATURED FULL STACK ==========
   {
     id: 15,
-    title: 'TicketForge',
+    title: 'Tixlo',
     category: 'fullstack',
     description: 'Production-ready event ticketing & offline QR check-in platform. Prevents overselling with Postgres FOR UPDATE row locks, 10-minute hold expirations, idempotent Razorpay webhooks, Redis/BullMQ queues, and an IndexedDB offline gate scanner with HMAC-signed passes.',
     techStack: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'Prisma', 'Redis', 'BullMQ', 'Razorpay'],
     status: 'live',
-    thumbnail: '/projects/ticketforge/tf_1.png',
+    thumbnail: '/projects/Tixlo/tf_1.png',
     thumbnails: [
-      '/projects/ticketforge/tf_1.png',
-      '/projects/ticketforge/tf_2.png',
-      '/projects/ticketforge/tf_3.png',
-      '/projects/ticketforge/tf_4.png',
+      '/projects/Tixlo/tf_1.png',
+      '/projects/Tixlo/tf_2.png',
+      '/projects/Tixlo/tf_3.png',
+      '/projects/Tixlo/tf_4.png',
     ],
     architecture: [
       'Checkout & 10m Hold',
@@ -40,8 +40,8 @@ export const projects = [
       },
     ],
     links: {
-      live: 'https://ticketforge-07.vercel.app',
-      github: 'https://github.com/Raushankumar0720/ticketforge',
+      live: 'https://tixlo.vercel.app',
+      github: 'https://github.com/Raushankumar0720/tixlo',
       youtube: null,
     },
   },
@@ -49,7 +49,7 @@ export const projects = [
     id: 12,
     title: 'BYND',
     category: 'fullstack',
-    description: 'No-code bidirectional sync engine that eliminates manual data entry. BYND connects Excel, CRM & invoices in real-time with AI-powered field mapping, conflict resolution, and automatic global tax compliance — saving global SMBs 16+ hours/week.',
+    description: 'No-code bidirectional sync engine that eliminates manual data entry. BYND connects Excel, CRM & invoices in real-time with AI-powered field mapping, conflict resolution, and automatic global tax compliance â€” saving global SMBs 16+ hours/week.',
     techStack: ['React', 'Redux Toolkit', 'Node.js', 'Express', 'MongoDB', 'Mongoose', 'Axios', 'Vite', 'REST API'],
     status: 'live',
     thumbnail: '/projects/bynd/bynd_1.png',
@@ -112,12 +112,12 @@ export const projects = [
     description: '2nd Place (Best Innovation) at HackIndia Ahmedabad (36-hr hackathon). AI-powered hospital medical inventory system that forecasts stock shortages from historical usage and automates reorder alerts.',
     techStack: ['React', 'Node.js', 'MongoDB', 'TensorFlow.js', 'Chart.js'],
     status: 'live',
-    thumbnail: '/projects/ticketforge/tf_1.png',
+    thumbnail: '/projects/Tixlo/tf_1.png',
     thumbnails: [
-      '/projects/ticketforge/tf_1.png',
-      '/projects/ticketforge/tf_2.png',
-      '/projects/ticketforge/tf_3.png',
-      '/projects/ticketforge/tf_4.png',
+      '/projects/Tixlo/tf_1.png',
+      '/projects/Tixlo/tf_2.png',
+      '/projects/Tixlo/tf_3.png',
+      '/projects/Tixlo/tf_4.png',
     ],
     architecture: [
       'Checkout & 10m Hold',
@@ -255,7 +255,7 @@ export const projectCategories = [
 ];
 
 export const statusConfig = {
-  live: { label: 'Live', color: 'var(--status-live)', icon: '🟢' },
-  'in-progress': { label: 'In Progress', color: 'var(--status-progress)', icon: '🟡' },
-  planned: { label: 'Planned', color: 'var(--status-planned)', icon: '🔵' },
+  live: { label: 'Live', color: 'var(--status-live)', icon: 'ðŸŸ¢' },
+  'in-progress': { label: 'In Progress', color: 'var(--status-progress)', icon: 'ðŸŸ¡' },
+  planned: { label: 'Planned', color: 'var(--status-planned)', icon: 'ðŸ”µ' },
 };

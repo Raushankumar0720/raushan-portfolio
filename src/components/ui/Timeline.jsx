@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+﻿import { motion } from 'framer-motion';
 import { FaGraduationCap, FaTrophy, FaCode, FaRocket } from 'react-icons/fa6';
 import './Timeline.css';
 
@@ -8,11 +8,11 @@ const timelineData = [
     title: 'Production SaaS & Open Source',
     category: 'engineering',
     icon: <FaRocket />,
-    desc: 'Shipped TicketForge (PostgreSQL FOR UPDATE locks, BullMQ, Razorpay webhooks, offline QR gate) and BYND. Merged OSS fixes in BerriAI/litellm (#42887), accordproject/apap (#357), and gods-eye-view (#722).',
+    desc: 'Shipped Tixlo (PostgreSQL FOR UPDATE locks, BullMQ, Razorpay webhooks, offline QR gate) and BYND. Merged OSS fixes in BerriAI/litellm (#42887), accordproject/apap (#357), and gods-eye-view (#722).',
   },
   {
     year: '2026',
-    title: "2nd Place — CodingGita HackSprint '26",
+    title: "2nd Place â€” CodingGita HackSprint '26",
     category: 'hackathon',
     icon: <FaTrophy />,
     desc: 'Built Digital Twin Autopilot in 30 hours using React, FastAPI, Groq LPU, and RAG across Telegram and WhatsApp with an instant Kill Switch dashboard.',
@@ -26,7 +26,7 @@ const timelineData = [
   },
   {
     year: '2025',
-    title: 'B.E. in CSE — Swaminarayan University',
+    title: 'B.E. in CSE â€” Swaminarayan University',
     category: 'education',
     icon: <FaGraduationCap />,
     desc: 'Started B.E. in Computer Science & Engineering (CGPA: 8.93/10 across Sem 1 & 2) alongside C++ Data Structures & Algorithms on LeetCode.',

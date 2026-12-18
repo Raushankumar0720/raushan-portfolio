@@ -1,4 +1,4 @@
-import { useState, useRef } from 'react';
+﻿import { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaPaperPlane, FaMapPin, FaEnvelope, FaCircleCheck, FaCopy, FaCheck } from 'react-icons/fa6';
 import emailjs from '@emailjs/browser';
@@ -45,7 +45,7 @@ export default function Contact() {
       setTimeout(() => setIsSubmitted(false), 5000);
     } catch (error) {
       console.error('EmailJS Error:', error);
-      setErrorMsg(`Could not send via form right now — email me directly at ${contactInfo.email}`);
+      setErrorMsg(`Could not send via form right now â€” email me directly at ${contactInfo.email}`);
     } finally {
       setIsLoading(false);
     }
@@ -73,7 +73,7 @@ export default function Contact() {
               Get in <span className="gradient-text">touch.</span>
             </h2>
             <p className="contact-desc">
-              Looking for a Full Stack or Backend Intern, or want to talk through TicketForge or an open-source PR? Reach out directly by email or use the form.
+              Looking for a Full Stack or Backend Intern, or want to talk through Tixlo or an open-source PR? Reach out directly by email or use the form.
             </p>
 
             <div className="contact-details">
@@ -140,7 +140,7 @@ export default function Contact() {
             <div className="contact-availability">
               <span className="contact-avail-dot" />
               <span className="contact-avail-text">
-                {contactInfo.availability} — {contactInfo.roles.join(' · ')}
+                {contactInfo.availability} â€” {contactInfo.roles.join(' Â· ')}
               </span>
             </div>
           </motion.div>
